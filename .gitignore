@@ -1,0 +1,32 @@
+# Build directories
+build/
+bin/
+out/
+x64/
+x86/
+Debug/
+Release/
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.suo
+*.sln.docstates
+*.pdb
+*.ilk
+*.obj
+!models/**/*.obj
+*.tlog
+*.log
+
+# Compiled binaries & libraries
+*.exe
+*.dll
+*.lib
+*.so
+*.dylib
+*.a
+
+# OS files
+.DS_Store
+Thumbs.db
